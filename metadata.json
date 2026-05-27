@@ -1,0 +1,6 @@
+{
+  "name": "Guru Krupa Gifts",
+  "description": "Guru Krupa Gifts is a modern offline-first retail business companion featuring client-side catalogs, interactive POS billing, inventory trackers, and an analytics dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
